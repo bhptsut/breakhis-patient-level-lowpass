@@ -1,0 +1,63 @@
+{
+  "config": "dn_avg",
+  "fold": 1,
+  "seed": 12524,
+  "epochs": 30,
+  "batch": 16,
+  "steps_per_epoch": 79,
+  "optimizer_updates": 2370,
+  "n_train": 1252,
+  "n_val": 330,
+  "n_test": 349,
+  "n_patients": {
+    "train": 50,
+    "val": 14,
+    "test": 16
+  },
+  "class_weights": [
+    2.4453,
+    0.2825,
+    1.0032,
+    2.9528,
+    1.1507,
+    1.4626,
+    1.6302,
+    1.8198
+  ],
+  "init_weight_sum": -1209.8768310546875,
+  "init_weight_sum_shared": -1209.8768310546875,
+  "network": "DenseNet121",
+  "dn_weights": "imagenet",
+  "lowpass_kernel_sum": null,
+  "params": 7045704,
+  "macs": {
+    "conv_macs": 2833137664,
+    "dense_macs": 8192,
+    "pooling_ops": 2308096,
+    "total": 2835453952
+  },
+  "train_seconds": 583.3303816318512,
+  "test_inference_ms_per_image": 20.90550357086269,
+  "best_val_epoch": 1,
+  "min_val_loss": 1.463563323020935,
+  "final_lr": 3.12499992105586e-06,
+  "fold_metrics_descriptive": {
+    "final": {
+      "acc": 0.5931232091690545,
+      "macro_f1_present": 0.4568673638220242
+    },
+    "best_val": {
+      "acc": 0.4183381088825215,
+      "macro_f1_present": 0.2694851974310459
+    }
+  },
+  "env": {
+    "python": "3.13.18",
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1",
+    "numpy": "2.4.6",
+    "pywt": "1.8.0",
+    "gpu": "NVIDIA L4, 580.82.07",
+    "deterministic_ops": true
+  }
+}
