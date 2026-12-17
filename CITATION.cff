@@ -3,6 +3,7 @@ message: "If you use this code or these data, please cite the article and this r
 title: "Symlet Wavelet Pooling for Breast Histopathology Classification Under Patient-Level Evaluation: Effects of Gain, Filter Shape and Backbone — code, split manifests, audits and run outputs"
 version: "v1.0-jdsis12523-r1"
 date-released: "2026-12-18"
+doi: "10.5281/zenodo.25340649"
 repository-code: "https://github.com/bhptsut/breakhis-patient-level-lowpass"
 license: "MIT"
 authors:

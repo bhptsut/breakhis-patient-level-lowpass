@@ -4,7 +4,7 @@ Code, split manifests, audits and per-run outputs for the revised manuscript
 
 > R. Onjun, T. Sritarapipat, S. Kaennakham. *Symlet Wavelet Pooling for Breast Histopathology Classification Under Patient-Level Evaluation: Effects of Gain, Filter Shape and Backbone*. Journal of Data Science and Intelligent Systems (submitted, manuscript JDSIS-12523, revision 1).
 
-Repository: https://github.com/bhptsut/breakhis-patient-level-lowpass · Release: v1.0-jdsis12523-r1
+Repository: https://github.com/bhptsut/breakhis-patient-level-lowpass · Release: v1.0-jdsis12523-r1 · Archived copy: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25340649.svg)](https://doi.org/10.5281/zenodo.25340649)
 
 The study compares downsampling operators (max, average, strided convolution, Symlet2 kernel K and K/2, Symlet2 K/2 with symmetric padding, binomial BlurPool) in a CNN trained from scratch and in an ImageNet-pretrained DenseNet121. It uses eight-subtype classification of BreaKHis 40× images under patient-grouped five-fold cross-validation. Every number in Tables 3–5 and Figures 1, 2 and 4–7 can be regenerated from the files in this repository with one command (see [Reproduce the tables and figures](#reproduce-the-tables-and-figures)).
 
