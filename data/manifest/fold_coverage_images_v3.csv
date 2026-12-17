@@ -1,0 +1,16 @@
+fold,role,adenosis,ductal_carcinoma,fibroadenoma,lobular_carcinoma,mucinous_carcinoma,papillary_carcinoma,phyllodes_tumor,tubular_adenoma
+fold0,test,35,165,37,31,85,40,0,0
+fold0,train,64,514,176,71,105,84,51,133
+fold0,val,15,153,40,22,15,21,58,16
+fold1,test,35,125,31,51,26,21,13,47
+fold1,train,64,554,156,53,136,107,96,86
+fold1,val,15,153,66,20,43,17,0,16
+fold2,test,29,179,88,0,61,19,0,16
+fold2,train,70,524,139,73,127,103,96,98
+fold2,val,15,129,26,51,17,23,13,35
+fold3,test,15,113,80,22,16,30,58,47
+fold3,train,70,615,150,82,114,98,51,86
+fold3,val,29,104,23,20,75,17,0,16
+fold4,test,0,250,17,20,17,35,38,39
+fold4,train,79,474,204,73,147,89,71,94
+fold4,val,35,108,32,31,41,21,0,16

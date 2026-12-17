@@ -1,0 +1,15 @@
+{
+  "fold_seed": 2864,
+  "rule": "outer StratifiedGroupKFold by patient; val = max(1, round(20%)) of training patients per subtype when >=2; seed chosen on labels only",
+  "class_order": [
+    "adenosis",
+    "ductal_carcinoma",
+    "fibroadenoma",
+    "lobular_carcinoma",
+    "mucinous_carcinoma",
+    "papillary_carcinoma",
+    "phyllodes_tumor",
+    "tubular_adenoma"
+  ],
+  "mag": "40X"
+}

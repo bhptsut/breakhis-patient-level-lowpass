@@ -1,0 +1,18 @@
+{
+  "fold_seed": 2864,
+  "rule": "outer StratifiedGroupKFold by patient (stratified by subtype); val = max(1, round(20%)) of a subtype's remaining patients only if >= 3 remain; seed chosen on labels only (train coverage, test coverage, min train patients, val coverage, even test sizes)",
+  "class_order": [
+    "adenosis",
+    "ductal_carcinoma",
+    "fibroadenoma",
+    "lobular_carcinoma",
+    "mucinous_carcinoma",
+    "papillary_carcinoma",
+    "phyllodes_tumor",
+    "tubular_adenoma"
+  ],
+  "mag": "40X",
+  "excluded_ids": [
+    "14-13412"
+  ]
+}

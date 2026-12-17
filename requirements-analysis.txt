@@ -1,0 +1,6 @@
+# Regenerate tables and figures from runs/ (analysis/reproduce_results.py, analysis/figure2_schematic.py)
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+PyWavelets>=1.4

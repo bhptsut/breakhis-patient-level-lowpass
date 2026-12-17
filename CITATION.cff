@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the article and this release."
+title: "Symlet Wavelet Pooling for Breast Histopathology Classification Under Patient-Level Evaluation: Effects of Gain, Filter Shape and Backbone — code, split manifests, audits and run outputs"
+version: "v1.0-jdsis12523-r1"
+date-released: "2026-12-18"
+repository-code: "https://github.com/bhptsut/breakhis-patient-level-lowpass"
+license: "MIT"
+authors:
+  - family-names: Onjun
+    given-names: Ratapong
+    affiliation: "Suranaree University of Technology"
+  - family-names: Sritarapipat
+    given-names: Tanakorn
+    affiliation: "Suranaree University of Technology"
+  - family-names: Kaennakham
+    given-names: Sayan
+    affiliation: "Suranaree University of Technology"

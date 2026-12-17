@@ -1,0 +1,17 @@
+part,cls,files,exact,unique_sources,dihedral_extra,approx_thumb,unmatched,patients,originals_40x
+old_train,adenosis,630,360,90,270,0,270,4,114
+old_train,ductal_carcinoma,697,697,697,0,0,0,38,864
+old_train,fibroadenoma,621,621,207,414,0,0,10,253
+old_train,lobular_carcinoma,650,520,129,391,0,130,5,156
+old_train,mucinous_carcinoma,672,504,168,336,0,168,9,205
+old_train,papillary_carcinoma,594,396,99,297,0,198,6,145
+old_train,phyllodes_tumor,623,356,89,267,0,267,3,109
+old_train,tubular_adenoma,580,464,116,348,0,116,7,149
+old_test,adenosis,24,24,24,0,0,0,4,114
+old_test,ductal_carcinoma,167,167,167,0,0,0,36,864
+old_test,fibroadenoma,46,46,46,0,0,0,9,253
+old_test,lobular_carcinoma,26,26,26,0,0,0,5,156
+old_test,mucinous_carcinoma,37,37,37,0,0,0,9,205
+old_test,papillary_carcinoma,46,46,46,0,0,0,6,145
+old_test,phyllodes_tumor,20,20,20,0,0,0,3,109
+old_test,tubular_adenoma,33,33,33,0,0,0,6,149

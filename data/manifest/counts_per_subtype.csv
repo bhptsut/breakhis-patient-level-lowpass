@@ -1,0 +1,11 @@
+,all_mags,all_mags,40X,40X,40X_after_exclusion,40X_after_exclusion
+,patients,images,patients,images,patients,images
+subtype,,,,,,
+adenosis,4,444,4,114,4,114
+ductal_carcinoma,38,3451,38,864,37,832
+fibroadenoma,10,1014,10,253,10,253
+lobular_carcinoma,5,626,5,156,4,124
+mucinous_carcinoma,9,792,9,205,9,205
+papillary_carcinoma,6,560,6,145,6,145
+phyllodes_tumor,3,453,3,109,3,109
+tubular_adenoma,7,569,7,149,7,149

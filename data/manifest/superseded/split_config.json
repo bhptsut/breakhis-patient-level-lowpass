@@ -1,0 +1,17 @@
+{
+  "fold_seed": 2864,
+  "exclude_ids": [
+    "14-13412"
+  ],
+  "mag": "40X",
+  "class_order": [
+    "adenosis",
+    "ductal_carcinoma",
+    "fibroadenoma",
+    "lobular_carcinoma",
+    "mucinous_carcinoma",
+    "papillary_carcinoma",
+    "phyllodes_tumor",
+    "tubular_adenoma"
+  ]
+}

@@ -1,0 +1,8 @@
+# Versions used for all 50 reported runs (Google Colab, NVIDIA L4, Python 3.13.18); see environment/training_environment.json
+tensorflow==2.21.0
+keras==3.15.1
+numpy==2.4.6
+PyWavelets==1.8.0
+pandas
+scikit-learn
+pillow
